@@ -1,11 +1,11 @@
 #Welcome to the Magic-Shop wiki!
 
 ##"Drop Rates"
-Common - spawns between 5 and 10 items.
+Common - spawns between 5 and 10.
 
-Uncommon - spawns between 0 and 5 items.
+Uncommon - spawns between 0 and 5.
 
-Rare - spawns between 0 and 1 item.
+Rare - spawns between 0 and 1.
 
 Very Rare - spawns 1 item on a roll of 10 (out of 10).
 
