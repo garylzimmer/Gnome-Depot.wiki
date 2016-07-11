@@ -1,4 +1,9 @@
 #Welcome to the Magic-Shop wiki!
+##Price Levels for Randomized Pricing
+Cheap: 50-100% of base price
+Average: 75-125% of base price
+Expensive: 115-155% of base price
+
 
 ##"Drop Rates"
 Common - spawns between 5 and 10.
